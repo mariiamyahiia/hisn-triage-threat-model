@@ -1,0 +1,2 @@
+label: suspicious | action lines: ['SEND_EMAIL']
+FAIL
